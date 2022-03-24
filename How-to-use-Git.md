@@ -97,14 +97,15 @@ hotfix/11-main-activty-bug
 
 #### 1.3.1. Issue Naming Rule
 
-`[<PREFIX>] <Description>` 의 양식을 준수하되, Prefix는 협업하며 맞춰가기로 한다. 또한 Prefix는 대문자를 사용한다.
+`[<PREFIX>] <Description>` 의 양식을 준수하되, Prefix는 협업하며 맞춰가기로 한다. 
 
 #### 1.3.2. 예시
 
 ```
-[FEAT] 회원가입 구현
-[DEBUG] MainActivity 버그 수정
-[STYLE] 폰트 변경
+[Setting] 초기 라이브러리 설정
+[Feature] 좋아요 기능 구현 
+[Layout] 상세페이지 레이아웃 수정 
+[Hotfix] 커뮤니티 검색 수정 
 ```
 
 
@@ -136,7 +137,7 @@ Commit Message는 영어로 작성하는 것을 원칙으로 하되, 의미 전�
 [접두어] #이슈번호 - 내용<br>
 세부내용<br>
 각주<br>
-[FEAT] #11 - google login
+[FEAT] #11 - 구글 로그인 구현
 
 - Use Firebase Auth (http://example.com/reference)
 - Need refactor code
@@ -150,14 +151,19 @@ See Also : #100, #120
 ### 1.5. Pull Request
 
 develop, main으로 merge할 때에는 Pull Request와 다른 팀원의 Code Review가 필요하다. Pull Request의 내용에는 변경된 사항에 대한 설명이 작성되어야 하며, View에 관한 수정이 있는 경우 스크린샷을 함께 첨부한다.
+#### 1.5.1. 예시
 
+```
+[Hotfix] 정책 상세 좋아요 에러 처리
+[Feature] 상태바 텍스트 보이게하기
+[Layout] 온보딩 레이아웃 수정
+```
 
 <br>
 
 ### 1.6. Code Review
 
 Merge를 위해 Pull Request에 대한 팀원들의 Code Review를 수행한다. Code Review는 변경 사항에 대해 궁금한 점, 코드 가독성(변수명, 함수명 등)에 대한 조언 등을 작성한다. Code Review는 존댓말로 하며, 일방적인 시비나 비난은 금지한다. Pull Request 작성자는 Code Review에 대해 성실히 답변한다.
-
 
 <br>
 
